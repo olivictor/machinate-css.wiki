@@ -1,0 +1,6 @@
+# Clearfix
+
+```sass
+@include clearfix;
+```
+
